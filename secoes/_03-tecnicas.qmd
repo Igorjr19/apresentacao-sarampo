@@ -1,0 +1,34 @@
+# Técnicas de visualização
+
+## Técnicas utilizadas
+
+::: {.tabela-compacta}
+| Técnica | Onde aparece | Para quê |
+|---|---|---|
+| Séries temporais (linhas e barras) | cobertura e casos no Brasil; focos de 2025-2026 | tendência e evolução semanal |
+| Linha do tempo com bolhas | Brasil ano a ano; surto em cada estado | início, pico, volume e alcance |
+| Ranking em barras | variação das doses | comparar os estados |
+| Mapa de calor UF × mês | cobertura da 1ª dose | identificar quedas e recuperações nas 27 UFs |
+| Mapa coroplético | incidência por ano e por mês, variação das doses | distribuição espacial da incidência |
+| Pequenos múltiplos | incidência por ano e por mês | comparar períodos lado a lado |
+| Coroplético bivariado | cobertura e incidência nos municípios | relacionar duas variáveis no espaço |
+
+: {tbl-colwidths="[28,44,28]"}
+:::
+
+::: {.fonte}
+Interação: barras de tempo e menus filtram o recorte; passar o mouse mostra os valores (detalhe sob demanda).
+:::
+
+## Ferramentas
+
+| Etapa | Ferramentas |
+|---|---|
+| Obtenção e pipeline | Python, pandas, NumPy, DuckDB, PyArrow (Parquet), dbfread e numba (arquivos .dbc do DATASUS) |
+| Armazenamento | camadas bronze, silver e gold em Parquet, publicadas no Azure Blob Storage |
+| Análise exploratória | Jupyter, matplotlib, seaborn e SciPy |
+| Visualizações da apresentação | Plotly (gráficos interativos) e JavaScript próprio (barras de recorte dos mapas) |
+| Apresentação | Quarto e reveal.js |
+
+: {tbl-colwidths="[32,68]"}
+

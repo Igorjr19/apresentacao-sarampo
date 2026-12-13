@@ -1,0 +1,37 @@
+# Resultados: panorama da vacinação e dos casos
+
+```{python}
+import sys
+
+sys.path.insert(0, "graficos")
+from tema import mostrar
+import historico
+```
+
+## Incidência de sarampo por UF em anos selecionados, 1997 a 2026 {.interativo}
+
+```{python}
+mostrar(historico.ondas_sarampo())
+```
+
+::: {.fonte}
+Incidência anual por UF (casos confirmados por 100 mil hab.) na epidemia de 1997, no surto de 2013-2015 (2014), em
+quatro anos do surto de 2018-2022 e nos dois anos mais recentes. Casos: tabela oficial do MS até 2006 e SINAN depois (ano de
+notificação). População: IBGE/DATASUS. *2026 até setembro.
+:::
+
+## Cobertura da 1ª dose nos estados mês a mês {.interativo}
+
+::: {.como-ler}
+Cada linha é um estado e cada coluna, um mês: azul = na meta, laranja e vermelho = abaixo dela.
+:::
+
+```{python}
+mostrar(historico.cobertura_uf_mes())
+```
+
+::: {.fonte}
+Cobertura D1 em 12 meses móveis, crianças de 1 ano. Linha "Brasil" no topo; UFs agrupadas por região, na ordem do
+código do IBGE. Doses: SI-PNI (TabNet até 2022, base nominal desde 2023); população-alvo: SINASC.
+:::
+

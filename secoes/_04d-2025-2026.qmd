@@ -1,0 +1,41 @@
+# Resultados: 2025 e 2026
+
+```{python}
+import sys
+
+sys.path.insert(0, "graficos")
+from tema import mostrar
+import vacinacao
+import atualidade
+```
+
+## Variação das doses aplicadas entre anos nos estados {.interativo}
+
+::: {.como-ler}
+Mapa e ranking mostram a mesma variação: azul = mais doses que no ano anterior, laranja = menos.
+:::
+
+```{python}
+mostrar(vacinacao.variacao_doses())
+```
+
+::: {.fonte}
+Doses de vacinas com componente sarampo por mil habitantes, de janeiro a setembro de cada ano, comparadas com o ano
+anterior. Use o menu para escolher os anos. Fontes: SI-PNI (TabNet até 2019, nominal desde 2020) e IBGE/DATASUS.
+:::
+
+## Focos de 2025 e 2026 e a cobertura local {.interativo}
+
+::: {.como-ler}
+Uma coluna por estado: em cima, casos por semana; embaixo, a cobertura do estado e a dos municípios com casos.
+:::
+
+```{python}
+mostrar(atualidade.focos_recentes())
+```
+
+::: {.fonte}
+UFs com 5 casos ou mais em 2025-2026. Em cima: casos por semana de notificação (SINAN, até set/2026). Embaixo:
+cobertura D1 da UF e dos municípios com casos, 2023-2026 (SI-PNI nominal + SINASC).
+:::
+

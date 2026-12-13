@@ -1,0 +1,56 @@
+# Resultados: cobertura e casos juntos
+
+```{python}
+import sys
+
+sys.path.insert(0, "graficos")
+from tema import mostrar
+import historico
+import municipios
+```
+
+## Cobertura vacinal e casos no Brasil de 2007 a 2026 {.interativo}
+
+::: {.como-ler}
+Três painéis no mesmo eixo dos anos: cobertura, casos (escala logarítmica) e quantas UFs atingiram a meta.
+:::
+
+```{python}
+mostrar(historico.serie_nacional())
+```
+
+::: {.fonte}
+Cobertura: SI-PNI (CPNI até 2016, TabNet 2017-2022, nominal + SINASC desde 2023). Casos: SINAN, ano de notificação.
+*2026 até setembro.
+:::
+
+## Cobertura, casos e estados com casos no Brasil, ano a ano {.interativo}
+
+::: {.como-ler}
+A linha é a cobertura de cada ano; a área da bolha é o número de casos e a cor, em quantos estados eles apareceram.
+:::
+
+```{python}
+mostrar(historico.linha_do_tempo_nacional())
+```
+
+::: {.fonte}
+Linha: cobertura D1 no ano. Bolhas: área = casos confirmados no país; cor = número de UFs com pelo menos um caso.
+Fontes: SI-PNI e SINAN. *2026 até setembro.
+:::
+
+## Cobertura e incidência nos municípios ano a ano {.interativo}
+
+::: {.como-ler}
+A cor combina as duas variáveis; o número em cada quadrado da legenda é quantos municípios estão naquela combinação no ano.
+:::
+
+```{python}
+mostrar(municipios.mapa_bivariado())
+```
+
+::: {.fonte}
+Mapa bivariado: cor = combinação de 3 classes de cobertura D1 e 3 de incidência no ano. Use a barra para mudar o ano.
+Fontes: SI-PNI, SINAN e IBGE/DATASUS.
+:::
+

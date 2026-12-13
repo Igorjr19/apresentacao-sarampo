@@ -1,0 +1,74 @@
+# Introdução
+
+## O sarampo
+
+> O sarampo é uma doença infecciosa altamente contagiosa que já foi uma das principais causas de
+> mortalidade infantil em todo o mundo. (Brasil, [2025])
+
+| Classificação | Código |
+|---|---|
+| CID-10 | B05 Sarampo |
+| CID-11 | 1F03 Sarampo |
+
+## Vacinação
+
+- **Objetivo:** proteger quem é vacinado e, com coberturas altas e homogêneas, interromper a circulação
+  do vírus na população (imunidade coletiva)
+- Como o sarampo é muito transmissível, a meta de cobertura é de **95%** (Brasil, 2024)
+- Vacinas com componente sarampo: **tríplice viral**, a da rotina infantil, além da tetra viral e da
+  dupla viral
+- Tríplice viral no calendário: **1ª dose aos 12 meses** e **2ª dose aos 15 meses**
+
+## Eliminação e surtos posteriores
+
+| Ano | Acontecimento |
+|---|---|
+| 2016 | Brasil recebe o certificado de eliminação do sarampo |
+| 2018 | O vírus volta a circular, a partir da região Norte |
+| 2019 | 21.741 casos; transmissão endêmica retomada e certificado perdido |
+| 2022 | Último caso de transmissão endêmica, em junho |
+| 2024 | A OPAS volta a certificar o Brasil como livre do sarampo |
+| 2025 | 41 casos, 26 deles em Campos Lindos (TO) |
+| 2026 | 47 casos até setembro, 29 deles na capital paulista |
+| nov/2026 | O Brasil mantém a eliminação; Bolívia, México e Estados Unidos perdem o status |
+
+: {tbl-colwidths="[12,88]"}
+
+::: {.fonte}
+Casos de 2019, 2025 e 2026: SINAN (DATASUS), notificações até 23/09/2026.
+:::
+
+## Histórico da vacinação contra o sarampo
+
+| Período | Vacinação no Brasil |
+|---|---|
+| 1973 | Criação do Programa Nacional de Imunizações (PNI) |
+| Anos 1980 | Cerca de 100 mil casos de sarampo por ano |
+| 1992-2000 | Tríplice viral entra na rotina aos poucos, estado por estado |
+| 1994-1996 | Cobertura da vacina contra o sarampo entre **71%** e **87%** |
+| 1997-2016 | Cobertura de **95% ou mais** em todos os anos |
+| 2017 | 1ª dose cai para **86,2%** |
+| 2018 | **92,6%** na 1ª dose e **76,9%** na 2ª |
+| 2021 | 1ª dose em **74,9%**; 2ª dose em **53,2%**, contra 92,9% em 2014 |
+| 2022 | 1ª dose em **80,7%**, ainda abaixo da meta |
+
+: {tbl-colwidths="[16,84]"}
+
+::: {.fonte}
+Coberturas: SI-PNI, TabNet (DATASUS). Vacina monovalente até 2001 e 1ª dose da tríplice viral a partir de 2002.
+:::
+
+## Objetivo
+
+Fazer uma **análise visual exploratória** da cobertura vacinal contra o sarampo e da incidência
+da doença no Brasil, de 2007 a 2026, por UF e por município.
+
+- **Descrever** a série histórica de vacinação e de casos, no tempo e no espaço
+- **Explorar** as perguntas norteadoras:
+  1. A queda da cobertura vacinal antecedeu o retorno do sarampo?
+  2. As áreas com menor cobertura concentraram a maior incidência?
+- **Caracterizar** os focos de 2025 e 2026 à luz das mesmas perguntas
+
+As visualizações descrevem padrões e levantam hipóteses. Elas não medem o efeito da cobertura
+sobre a incidência.
+

@@ -1,0 +1,336 @@
+/*-- scss:defaults --*/
+$presentation-font-size-root: 32px;
+$presentation-heading-font-weight: 600;
+$link-color: #1f5f8b;
+
+/*-- scss:rules --*/
+.reveal .slide-number,
+.reveal .footer {
+  font-size: 0.5em;
+}
+
+.reveal .pergunta {
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.reveal .apoio {
+  margin-top: 1.5em;
+  text-align: center;
+  color: #52514e;
+  font-size: 0.7em;
+}
+
+.reveal .fonte {
+  position: absolute;
+  bottom: 1.2em;
+  font-size: 0.5em;
+  color: #898781;
+}
+
+.reveal .interativo h2 {
+  margin-bottom: 0.2em;
+}
+
+/* O Quarto põe overflow-x: auto nas saídas das células, o que faz o navegador
+   mostrar barras de rolagem quando o mapa encosta na borda. */
+.reveal .interativo .cell-output-display {
+  overflow: visible;
+}
+
+/* Mapa de incidência por UF: barra de recorte, animação e pequenos múltiplos */
+.reveal .mapa-uf {
+  font-size: 14px;
+  color: #0b0b0b;
+}
+
+.reveal .mapa-uf button {
+  font: inherit;
+  background: #fff;
+  border: 1px solid #c8c8c8;
+  border-radius: 3px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+
+.reveal .mapa-uf button:disabled {
+  color: #c8c8c8;
+  cursor: default;
+}
+
+.reveal .mu-controle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 4px 10px 0;
+}
+
+.reveal .mu-modos {
+  display: flex;
+}
+
+.reveal .mu-modos button + button {
+  border-left: none;
+}
+
+.reveal .mu-modos button.ativo {
+  background: #eeeeee;
+  font-weight: 600;
+}
+
+.reveal .mu-barra {
+  position: relative;
+  flex: 1;
+  height: 34px;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.reveal .mu-trilho,
+.reveal .mu-selecao {
+  position: absolute;
+  top: 10px;
+  height: 4px;
+}
+
+.reveal .mu-trilho {
+  left: 0;
+  right: 0;
+  background: #dddddd;
+}
+
+.reveal .mu-selecao {
+  background: #6a51a3;
+}
+
+.reveal .mu-alca {
+  position: absolute;
+  top: 2px;
+  width: 6px;
+  height: 20px;
+  margin-left: -3px;
+  background: #3f3f3f;
+  border-radius: 1px;
+  cursor: ew-resize;
+}
+
+.reveal .mu-cabeca {
+  position: absolute;
+  top: 5px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #3f007d;
+  box-sizing: border-box;
+  cursor: grab;
+}
+
+.reveal .mu-anos span {
+  position: absolute;
+  top: 18px;
+  font-size: 11px;
+  color: #6b6b6b;
+  line-height: 1;
+  padding-top: 5px;
+  transform: translateX(-50%);
+}
+
+.reveal .mu-rotulo {
+  min-width: 190px;
+  text-align: right;
+  line-height: 1.15;
+}
+
+.reveal .mu-mes {
+  font-size: 22px;
+}
+
+.reveal .mu-recorte {
+  font-size: 12px;
+  color: #6b6b6b;
+}
+
+.reveal .mu-multiplos {
+  font-size: 14px;
+  height: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.reveal .mu-multiplos[hidden] {
+  display: none;
+}
+
+.reveal .mu-grade {
+  display: grid;
+  gap: 2px 8px;
+}
+
+.reveal .mu-grade figure {
+  margin: 0;
+  text-align: center;
+}
+
+.reveal .mu-mes-mini {
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 15px;
+  color: #3f3f3f;
+}
+
+.reveal .mu-grade svg {
+  display: block;
+}
+
+.reveal .mu-grade path {
+  stroke: #c8c8c8;
+  stroke-width: 0.08;
+}
+
+.reveal .mu-legenda {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #3f3f3f;
+}
+
+
+
+.reveal .mu-aviso {
+  font-size: 18px;
+  color: #3f3f3f;
+}
+
+/* Lista de referências (ABNT): fonte menor para caberem várias no slide */
+.reveal .referencias p {
+  font-size: 0.5em;
+  line-height: 1.3;
+  margin: 0 0 0.6em;
+}
+
+.reveal .mu-classe {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.reveal .mu-classe i {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border: 1px solid #d9d8d2;
+}
+
+.reveal .mapa-casos {
+  font-size: 14px;
+  color: #0b0b0b;
+}
+
+/* Seção "Dados": pipeline medalhão */
+.reveal .tabela-compacta table {
+  font-size: 0.66em;
+}
+
+.reveal .medalhao {
+  display: flex;
+  align-items: stretch;
+  gap: 0.4em;
+  margin-top: 0.6em;
+}
+
+.reveal .medalhao .camada {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.5em 0.7em;
+  border-radius: 8px;
+  border-top: 8px solid;
+  background: #f6f5f2;
+  font-size: 0.62em;
+  display: flex;
+  flex-direction: column;
+}
+
+.reveal .medalhao .camada p {
+  margin: 0 0 0.3em;
+  color: #52514e;
+}
+
+.reveal .medalhao .nome {
+  display: block;
+  font-size: 1.5em;
+  font-weight: 600;
+  color: #222;
+}
+
+.reveal .medalhao .camada ul {
+  margin: 0 0 0.4em 1em;
+  flex: 1;
+}
+
+.reveal .medalhao .bronze { border-top-color: #a86b32; }
+.reveal .medalhao .silver { border-top-color: #9a9ca0; }
+.reveal .medalhao .gold   { border-top-color: #c9a227; }
+
+.reveal .medalhao .tamanho {
+  display: block;
+  font-size: 1.8em;
+  font-weight: 600;
+}
+
+.reveal .medalhao .seta {
+  align-self: center;
+  font-size: 1.4em;
+  color: #898781;
+}
+
+/* Linha de "como ler" logo abaixo do título dos gráficos */
+.reveal .como-ler {
+  margin: -0.4em 0 0;
+  font-size: 0.56em;
+  line-height: 1.2;
+  color: #52514e;
+}
+
+/* Slide de encerramento centralizado */
+.reveal .encerramento {
+  text-align: center;
+}
+
+.reveal .encerramento h2 {
+  font-size: 2.6em;
+  font-weight: 700;
+  color: #1f5f8b;
+  margin-bottom: 0.25em;
+}
+
+.reveal .encerramento .perguntas {
+  font-size: 1.45em;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 1.2em;
+}
+
+.reveal .encerramento .contatos {
+  max-width: 680px;
+  margin: 0 auto;
+  padding-top: 0.9em;
+  border-top: 1px solid #d9d8d2;
+  font-size: 0.72em;
+  line-height: 1.65;
+  color: #52514e;
+}
+
+.reveal .encerramento .repo {
+  margin-top: 0.9em;
+  font-size: 0.6em;
+}

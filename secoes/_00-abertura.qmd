@@ -1,0 +1,18 @@
+## {.center}
+
+::: {.pergunta}
+A queda da cobertura vacinal antecedeu o retorno do sarampo?\
+As áreas com menor cobertura concentraram a maior incidência?
+:::
+
+::: {.fragment .apoio}
+2007-2026 · 27 UFs e 5.570 municípios · SI-PNI e SINAN (DATASUS)
+:::
+
+## Visão geral
+
+1. Introdução: o sarampo e o contexto brasileiro
+2. Dados: obtenção, pipeline e limitações
+3. Técnicas de visualização
+4. Resultados
+5. Conclusão

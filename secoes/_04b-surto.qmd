@@ -1,0 +1,40 @@
+# Resultados: o surto de 2018 a 2022
+
+```{python}
+import sys
+
+sys.path.insert(0, "graficos")
+from tema import mostrar
+import mapa_uf
+import surto
+```
+
+## Incidência mensal de sarampo nos estados {.interativo}
+
+::: {.como-ler}
+Um mapa por mês, mais escuro = mais incidência; arraste as marcas da barra para mudar o período ou use Animação.
+:::
+
+```{python}
+mapa_uf.mostrar()
+```
+
+::: {.fonte}
+Incidência mensal por UF (casos por 100 mil hab., mês de notificação), 2007 a set/2026. Abre em 2018-2020, os anos
+com 98% dos casos do surto de 2018-2022. Fonte: SINAN (base preliminar) e população IBGE/DATASUS.
+:::
+
+## Duração e tamanho do surto em cada estado {.interativo}
+
+::: {.como-ler}
+Cada linha é um estado, do primeiro ao último mês com casos; bolha maior = mais casos naquele mês.
+:::
+
+```{python}
+mostrar(surto.linha_do_tempo_uf())
+```
+
+::: {.fonte}
+Uma linha por UF, do primeiro ao último mês (de notificação) com casos; área da bolha = casos no mês; traço escuro = mês de pico. UFs na ordem em que acumularam 5 casos; total do período entre parênteses. Fonte: SINAN.
+:::
+

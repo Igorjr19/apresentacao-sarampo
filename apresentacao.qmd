@@ -1,0 +1,41 @@
+---
+title: "Análise Visual Espaço-Temporal da Relação entre Cobertura Vacinal e Incidência de Sarampo no Brasil"
+subtitle: "Análise exploratória com dados do SI-PNI e do SINAN, 2007 a 2026"
+author: "Breno Ortiz Nalin · Ígor José Rodrigues · Lucas Gaspar Stumpf"
+institute: "Análise Visual de Dados · Prof. Danilo Medeiros Eler · PPGCC/UNESP · 14/12/2026"
+lang: pt-BR
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+format:
+  revealjs:
+    theme: [default, estilo.scss]
+    slide-number: true
+    progress: true
+    hash: true
+    transition: none
+    center: false
+    width: 1280
+    height: 720
+    footer: "Análise Visual de Dados · PPGCC/UNESP · 2026"
+    toc: false
+---
+
+{{< include secoes/_00-abertura.qmd >}}
+
+{{< include secoes/_01-introducao.qmd >}}
+
+{{< include secoes/_02-dados-e-pipeline.qmd >}}
+
+{{< include secoes/_03-tecnicas.qmd >}}
+
+{{< include secoes/_04a-panorama.qmd >}}
+
+{{< include secoes/_04c-cobertura-e-casos.qmd >}}
+
+{{< include secoes/_04b-surto.qmd >}}
+
+{{< include secoes/_04d-2025-2026.qmd >}}
+
+{{< include secoes/_05-conclusao.qmd >}}
