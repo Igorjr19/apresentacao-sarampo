@@ -25,7 +25,7 @@ Interação: barras de tempo e menus filtram o recorte; passar o mouse mostra os
 | Etapa | Ferramentas |
 |---|---|
 | Obtenção e pipeline | Python, pandas, NumPy, DuckDB, PyArrow (Parquet), dbfread e numba (arquivos .dbc do DATASUS) |
-| Armazenamento | camadas bronze, silver e gold em Parquet, publicadas no Azure Blob Storage |
+| Armazenamento | camadas bronze, silver e gold em Parquet; gold publicada no Kaggle |
 | Análise exploratória | Jupyter, matplotlib, seaborn e SciPy |
 | Visualizações da apresentação | Plotly (gráficos interativos) e JavaScript próprio (barras de recorte dos mapas) |
 | Apresentação | Quarto e reveal.js |
