@@ -6,17 +6,25 @@ Apresentação final da disciplina Análise Visual de Dados (PPGCC/UNESP, 2026),
 Slides em [Quarto](https://quarto.org/) com reveal.js e gráficos interativos em Plotly, com dados do SI-PNI,
 SINAN, SINASC e IBGE (2007 a 2026).
 
+- Apresentação: <https://igorjr19.github.io/apresentacao-sarampo/>
+- Pipeline de dados: <https://github.com/Igorjr19/pipeline-sarampo>
+- Dataset completo (Kaggle): <https://www.kaggle.com/datasets/gorjosrodrigues/sarampo-vacinacao-brasil>
+
 ## Como gerar
 
-Os gráficos leem a camada gold do pipeline do projeto, que não está neste repositório. Coloque-a em
-`data/gold/` na raiz (ou aponte a variável de ambiente `SARAMPO_GOLD` para ela).
+`data/gold/` traz as tabelas da camada gold que os gráficos leem, copiadas do
+[pipeline-sarampo](https://github.com/Igorjr19/pipeline-sarampo). Para usar outra cópia da gold, aponte a
+variável de ambiente `SARAMPO_GOLD` para ela.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install pandas pyarrow plotly jupyter
+pip install -r requirements.txt
 quarto render apresentacao.qmd    # gera apresentacao.html
 quarto preview apresentacao.qmd   # visualização com recarga automática
 ```
+
+A cada push na branch `main`, o workflow `.github/workflows/pages.yml` gera a apresentação e a publica no
+GitHub Pages.
 
 ## Organização
 
@@ -27,3 +35,4 @@ quarto preview apresentacao.qmd   # visualização com recarga automática
   `historico.py`, `municipios.py`, `surto.py`, `mapa_uf.py` (com `mapa_uf.js`), `vacinacao.py` e
   `atualidade.py` montam os gráficos de cada seção.
 - `estilo.scss`: ajustes de estilo sobre o tema padrão do reveal.js.
+- `data/gold/`: tabelas da camada gold usadas nos gráficos.

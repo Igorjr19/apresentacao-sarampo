@@ -139,5 +139,8 @@ Perguntas?
 :::
 
 ::: {.repo}
-<https://github.com/Igorjr19/apresentacao-sarampo>
+**Apresentação** · <https://igorjr19.github.io/apresentacao-sarampo/>  
+**Código da apresentação** · <https://github.com/Igorjr19/apresentacao-sarampo>  
+**Pipeline de dados** · <https://github.com/Igorjr19/pipeline-sarampo>  
+**Dataset (Kaggle)** · <https://www.kaggle.com/datasets/gorjosrodrigues/sarampo-vacinacao-brasil>
 :::
